@@ -1,0 +1,6 @@
+build/
+build.log
+.vs/
+.vscode/
+out/
+cpp-sandbox-project-brief.txt
